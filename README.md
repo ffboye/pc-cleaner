@@ -38,6 +38,6 @@ PC Cleaner has its own scanner. It doesn't only list big things, it tells you wh
 
 ## Status
 
-In development for Windows 11. There is no download yet, and the source code isn't public. Ideas and bug reports are welcome in [Issues](../../issues).
+In development for Windows 11. [Download the newest version](../../releases/latest/download/PC-Cleaner.exe). The source code isn't public. Ideas and bug reports are welcome in [Issues](../../issues).
 
 The screenshots use made-up files.
